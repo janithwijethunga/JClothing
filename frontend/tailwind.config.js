@@ -4,17 +4,19 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        jclothinggreenblue: "#10e6c5",
-        jclothingblack: "#102E44",
-        jred: "#DB2B39",
-        jblue: "#29335C",
-        jyellow: "#F3A712",
-        jLightyellow: "#F0CEA0",
-        jbrown: "#534D41"
-
+        canvas: "#F6F1EA",
+        ink: "#0B1B2B",
+        sand: "#E8DDCF",
+        sage: "#8AA399",
+        clay: "#C47A5A",
+        drift: "#F2E9DF",
       },
       fontFamily: {
-        poppins: ['Poppins', 'sans-serif'],
+        display: ["Fraunces", "serif"],
+        body: ["Manrope", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 20px 45px rgba(11, 27, 43, 0.08)",
       },
       
     },
